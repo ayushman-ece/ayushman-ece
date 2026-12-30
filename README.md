@@ -1,11 +1,21 @@
-# Hi 👋, I'm Ayushman
 
-🎓 BTech ECE Student  
+<div align="center">
 
-## 💻 What I’m Doing
-- Learning Python
-- Building small applications
-- Exploring AI and software development
+# AYUSHMAN TIWARI
+
+### `AI ENGINEER IN PROGRESS` · `PYTHON DEVELOPER` · `SYSTEM BUILDER`
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=2500&pause=700&color=00D9FF&center=true&vCenter=true&width=650&lines=Building+Intelligent+Systems;Developing+AI+Agents;Exploring+Machine+Learning;Turning+Ideas+Into+Products" />
+
+<br/>
+
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-00D9FF?style=flat-square&logo=github&logoColor=white&labelColor=111111)](https://github.com/ayushman-ece)
+
+</div>
+
+---
+
+
 
 ## 📌 Projects
 
