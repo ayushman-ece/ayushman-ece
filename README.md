@@ -1,10 +1,13 @@
- <div align="center">
+
+<div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:080B18,45:172554,100:312E81&text=AYUSHMAN%20TIWARI&fontColor=EAF2FF&fontSize=48&desc=AI%20ENGINEER%20%7C%20AGENTIC%20AI%20DEVELOPER&descSize=16&stroke=38BDF8" width="100%" alt="Ayushman Tiwari" />
 
 ### Exploring AI. Building Agents. Creating Impact.
 
 Building practical AI applications, agentic workflows and intelligent tools by combining Python engineering with LLMs, RAG and multimodal AI.
+
+**[🌐 Visit My Portfolio](https://ayushman-portfolio-mocha.vercel.app/)**
 
 [Email](mailto:ayushman28at@gmail.com) · [LinkedIn](https://www.linkedin.com/in/ayushman-tiwari-ba987a381/) · [LeetCode](https://leetcode.com/u/Ayushman2812/) · [GitHub](https://github.com/ayushman-ece)
 
@@ -149,6 +152,7 @@ Building practical AI applications, agentic workflows and intelligent tools by c
 
 Interested in collaborating on practical AI applications, agentic workflows and open-source projects.
 
+- **Portfolio:** [ayushman-portfolio-mocha.vercel.app](https://ayushman-portfolio-mocha.vercel.app/)
 - **Email:** ayushman28at@gmail.com
 - **LinkedIn:** [Ayushman Tiwari](https://www.linkedin.com/in/ayushman-tiwari-ba987a381/)
 - **LeetCode:** [Ayushman2812](https://leetcode.com/u/Ayushman2812/)
